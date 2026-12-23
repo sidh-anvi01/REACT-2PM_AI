@@ -91,18 +91,37 @@
 
 
 
+// import React from 'react'
+// import HomePage from './pages/HomePage'
+// import AboutPage from './pages/AboutPage'
+// import Navbar from './components/Navbar'
+// const App = () => {
+//   return (
+//     <div>
+//       {/* // <HomePag`e/>
+//       // <AboutPage/> */}
+//       <Navbar/>
+//       <HomePage/>
+//      </div>
+//   )
+// }
+
+// export default App
+
+
+
+
 import React from 'react'
-import HomePage from './pages/HomePage'
-import AboutPage from './pages/AboutPage'
-import Navbar from './components/Navbar'
+import ProfilePage from './pages/ProfilePage'
+import Footer from './components/Footer'
 const App = () => {
   return (
     <div>
-      {/* // <HomePag`e/>
-      // <AboutPage/> */}
-      <Navbar/>
-      <HomePage/>
-     </div>
+      <ProfilePage  name='rohan verma ' age={32} userName="rohn_123" />
+
+      {/* <Footer name="rohan verma " age={32}/> */}
+      
+    </div>
   )
 }
 
