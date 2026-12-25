@@ -114,13 +114,14 @@
 import React from 'react'
 import ProfilePage from './pages/ProfilePage'
 import Footer from './components/Footer'
+import UseStateEx from './components/UseStateEx'
 const App = () => {
   return (
     <div>
-      <ProfilePage  name='rohan verma ' age={32} userName="rohn_123" />
+      {/* <ProfilePage  name='rohan verma ' age={32} userName="rohn_123" /> */}
 
       {/* <Footer name="rohan verma " age={32}/> */}
-      
+      <UseStateEx></UseStateEx>
     </div>
   )
 }
